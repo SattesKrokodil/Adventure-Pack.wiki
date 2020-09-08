@@ -1,5 +1,6 @@
 ### Movement
-* You can **walljump** by pressing shift the moment you hit a wall. If you hold shift at a wall, you will start to slide down.
+(Keybinds can always be changed in options)
+* You can **walljump** by pressing shift the moment you hit a wall. If you hold shift at a wall, you will start to slide down. 
 * You are able to **crawl** - give it a keybind and start to move with 1 block height!
 
 ### Weapons, Gear, Spells
