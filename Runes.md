@@ -1,6 +1,6 @@
-###** RUNEWORDS:**
+### RUNEWORDS
 
-## **Armor:**
+## Armor:
 
 Sentinel(10): Cen Dos Ano Toq – Elemental resistances 
 
@@ -14,7 +14,7 @@ Rock Golem(30): Xer Cen Oru Ita – Armor flat and %
 
  
 
-## **Weapon:**
+## Weapon:
 
 Elemental Fury(10): Cen Dos Ano Toq – all Elements dmg 
 
@@ -29,7 +29,7 @@ Dawn Light(10): Cen Ita Nos – lightning dmg + chance to apply static
 Momentum(37): Yun Mos Nos Xer – phys dmg, armor pen, crit chance + dmg 
 
 
-## **Jewelry: **
+## Jewelry:
 
 Scholar(10): Ita Mos – 5-15% exp 
 
