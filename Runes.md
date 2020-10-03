@@ -1,4 +1,4 @@
-### RUNEWORDS
+# RUNEWORDS:
 
 ## Armor:
 
