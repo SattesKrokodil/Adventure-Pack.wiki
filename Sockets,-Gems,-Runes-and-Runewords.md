@@ -29,7 +29,7 @@ There are **nine** different kinds of gems, each gem can has **five** sizes or r
 
 ![](https://media.discordapp.net/attachments/710415802121191495/762248880305602570/unknown.png)
 
-## Gem Boni:
+## Gem Bonuses:
 
 ![](https://media.discordapp.net/attachments/710415802121191495/762255448946245652/unknown.png)
 
@@ -39,7 +39,7 @@ There are **nine** different kinds of gems, each gem can has **five** sizes or r
 
 ## Runes
 
-There are currently 13 runes in AoE and each rune gives you different boni. The difference between runes and gems is runewords, you can combine runes in sockets to create sequences.
+There are currently 13 runes in AoE and each rune gives you different bonuses. The difference between runes and gems is runewords, you can combine runes in sockets to create sequences.
 
 ![](https://media.discordapp.net/attachments/702799517765861466/762270379954929674/unknown.png)
 
@@ -59,7 +59,7 @@ Now use your runes one by one on the item and socket to create the runeword.
 
 ### Armor:
 
-Name(Levelrequirement): Rune1 Rune2 - Boni
+Name(Levelrequirement): Rune1 Rune2 - Bonuses
 
 Sentinel(10): Cen Dos Ano Toq – Elemental resistances 
 
