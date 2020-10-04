@@ -41,7 +41,7 @@ There are **seven** different kinds of gems, each gem can has **five** sizes or 
 
 There are currently 13 runes in AoE and each rune gives you different boni. The difference between runes and gems is runewords, you can combine runes in sockets to create sequences.
 
-![](https://media.discordapp.net/attachments/702799517765861466/762270572746506270/unknown.png)
+![](https://media.discordapp.net/attachments/702799517765861466/762270379954929674/unknown.png)
 
 ![](https://media.discordapp.net/attachments/710415802121191495/760781829485232138/unknown.png?width=698&height=492)
 
