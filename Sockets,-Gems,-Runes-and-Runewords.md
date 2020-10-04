@@ -35,6 +35,8 @@ There are **seven** different kinds of gems, each gem can has **five** sizes or 
 
 **Keep in mind: you can only socket one gem per type in any item. Which means you can not socket 3 rubies in one weapon. Stats are also capped at some % (WIP edit caps)**
 
+***
+
 ## Runes
 
 There are currently 13 runes in AoE and each rune gives you different boni. The difference between runes and gems is runewords, you can combine runes in sockets to create sequences.
