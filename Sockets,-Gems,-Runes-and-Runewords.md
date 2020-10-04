@@ -1,14 +1,36 @@
-# Gear Modify Station
+# Sockets
+## Gear Socketing Station
 
 This page is all about the little item modifications you can make in Age of Exile. At first, you will need to craft a **Gear Socketing Station**.
 
 ![](https://media.discordapp.net/attachments/710415802121191495/762237984228769812/unknown.png)
 ***
+### Sockets
 The next step is finding items with sockets - each modification needs a socket. If you want to insert three runes into a chestplate it would need three sockets in total. You can add empty sockets to any item which can have sockets using a **Crown of Discovery**. 
 
 ![](https://media.discordapp.net/attachments/710415802121191495/762228485761531924/unknown.png)          ![](https://media.discordapp.net/attachments/710415802121191495/762238742441230336/unknown.png)
 
 "Normal" items can have up to **three** sockets. If you get lucky you might find a relic - they can have up to **five** sockets.
+
+***
+### How to:
+Rightclick the Socketing station. Insert any item with empty sockets in the left field, insert a gem or rune in the right field, click on the hammer. Easy.
+
+![](https://media.discordapp.net/attachments/710415802121191495/762240208728490024/unknown.png)
+
+***
+# Runes, Gems and Runewords
+Both runes and gems work very similar. You can find them in chests and as loot drops from killing any hostile mobs. They offer bonus stats to increase your power or your defense, they change or add damage types and resistances.
+
+## Gems
+There are **seven** different kinds of gems, each gem can has **five** sizes or rarities. You can upgrade gems with a normal crafting station. You need three chipped gems to craft one flawed gem. (shown in the picture). This means you need a total of **243** chipped gems to craft **one ** perfect gem.
+
+## Runes
+
+
+![](https://media.discordapp.net/attachments/710415802121191495/760781829485232138/unknown.png?width=698&height=492)
+
+***
 
 ### Armor:
 
