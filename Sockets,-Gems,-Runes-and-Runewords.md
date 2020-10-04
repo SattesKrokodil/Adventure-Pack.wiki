@@ -23,7 +23,7 @@ Rightclick the Socketing station. Insert any item with empty sockets in the left
 Both runes and gems work very similar. You can find them in chests and as loot drops from killing any hostile mobs. They offer bonus stats to increase your power or your defense, they change or add damage types and resistances.
 
 ## Gems
-There are **seven** different kinds of gems, each gem can has **five** sizes or rarities. You can upgrade gems with a normal crafting station. You need three chipped gems to craft one flawed gem. (shown in the picture). This means you need a total of **243** chipped gems to craft **one** perfect gem.
+There are **nine** different kinds of gems, each gem can has **five** sizes or rarities. You can upgrade gems with a normal crafting station. You need three chipped gems to craft one flawed gem. (shown in the picture). This means you need a total of **243** chipped gems to craft **one** perfect gem.
 
 ![](https://media.discordapp.net/attachments/710415802121191495/760782582341959700/unknown.png?width=716&height=492)  
 
