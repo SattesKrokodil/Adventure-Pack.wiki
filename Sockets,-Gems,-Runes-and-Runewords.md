@@ -46,7 +46,18 @@ There are currently 13 runes in AoE and each rune gives you different boni. The 
 ***
 
 ## Runewords: 
+If you insert any item with sockets (you need to meet all requirements!) you see the possible runewords. (little scroll icons)
+
+![](https://media.discordapp.net/attachments/702799517765861466/762272330675650570/unknown.png?width=654&height=492)
+
+Now use your runes one by one on the item and socket to create the runeword.
+
+***
+
+
 ### Armor:
+
+Name(Levelrequirement): Rune1 Rune2 - Boni
 
 Sentinel(10): Cen Dos Ano Toq – Elemental resistances 
 
