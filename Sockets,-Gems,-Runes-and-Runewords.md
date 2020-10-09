@@ -1,5 +1,5 @@
 # Sockets
-### Gear Socketing Station
+###Socketing Station
 
 This page is all about the little item modifications you can make in Age of Exile. At first, you will need to craft a **Gear Socketing Station**.
 
