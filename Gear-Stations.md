@@ -11,7 +11,7 @@ This one is essential if you ever plan on crafting your own Age of Exile gear. I
 **Only gear with AoE stats can be salvaged. Per default you can not salvage crafted vanilla gear!**
 
 ## Socketing Station
-Insert any item with empty sockets in the left field, insert a gem or rune in the right field, then click on the hammer. Visit [Sockets, Gems, Runes and Runewords](https://github.com/RobertSkalko/Age-of-Exile/wiki/Sockets,-Gems,-Runes-and-Runewords) for more information.
+Insert any item with empty sockets in the left field, insert a gem or rune in the right field, then click on the hammer. Visit [Sockets, Gems, Runes and Runewords](https://github.com/Dyschromat/-Fabric-Adventure-Pack/wiki/Sockets,-Gems,-Runes-and-Runewords) for more information.
 
 ![](https://media.discordapp.net/attachments/710415802121191495/764125575237075044/unknown.png)
 
