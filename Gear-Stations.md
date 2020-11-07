@@ -1,5 +1,5 @@
 ## Salvage Station
-This one is essential if you ever plan on crafting your own Age of Exile gear. It is the tool to generate **magic essence** and rare **magic essence** and sometimes it genererates some leftovers like iron nuggets or ingots. For the station to work you simply put gear you don't need anymore into it and wait a few seconds until it's done. (Small tip: try to combine a Salvage Station with hoppers and chests!)
+This one is essential if you ever plan on crafting your own Age of Exile gear. It is the tool to generate different tiers of crafting dust and sometimes it genererates some leftovers like iron nuggets or ingots. For the station to work you simply put gear you don't need anymore into it and wait a few seconds until it's done. (Small tip: try to combine a Salvage Station with hoppers and chests!)
 
 ![](https://media.discordapp.net/attachments/710415802121191495/764066999981965322/unknown.png)
 
