@@ -1,1 +1,5 @@
 Welcome to the -Fabric-Adventure-Pack wiki!
+
+If you play this pack for the first time you will probably think that it feels like vanilla with a little extra here and there. This pack blends in. But after a few steps, after discovering the first few random generated dungeons, seeing the visually stunning biomes, mountains, caves and hills, after gearing your character a little bit and especially after your first night alone in pure darkness, surrounded by enemies you have not faced before - you will understand what adventure truly means.
+
+We wanted to increase the overall difficulty of the game, increase the immersion and transform it into what MC Dungeons should have been. Tons of new enemies to slay, dozens of new biomes,  origins, spells, talents, different rarities and randomized stats. A dynamic difficulty system - mobs get stronger and deadlier! This pack was also made with multiplayer in mind which means some mods didn't find their way into it due to causing balance issues, lag or crashes. 
