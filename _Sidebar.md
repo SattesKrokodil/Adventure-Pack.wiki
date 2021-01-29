@@ -14,6 +14,6 @@
 * [Weapons]()
 * [Gear]()
 * [Stations](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Gear-Stations)
-* [Runes and Gems]()
+* [Sockets, Gems and Runewords](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Sockets,-Gems,-Runes-and-Runewords)
 ### Dimensions
 ### 
