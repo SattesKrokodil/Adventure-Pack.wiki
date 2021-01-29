@@ -12,7 +12,7 @@
 
 ### Start your Adventure!
 * First Steps (Beginners Guide)
-* GUI
+* [GUI](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/GUI)
 * Gameplay Mechanics
 * Recipe Modifications
 * [Movement](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Movement)
