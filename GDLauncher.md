@@ -9,3 +9,5 @@
 **Browse Modpacks** - Browse already created modpacks to download.
 
 **Import Instance** - Import a zipped folder containing modpack contents.
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=FZfI1MaDrTE)
