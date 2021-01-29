@@ -33,8 +33,8 @@
 * Dynocaps
 * [Heartbond (teleport to player)](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Heartbond-(teleport-to-player))
 * Normal Teleporter
-* Claims (FLAN)
-* Art of Alchemy
+* [Claims (FLAN)](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Claims-(FLAN))
+* [Art of Alchemy](https://github.com/CumulusMC/Art-of-Alchemy/wiki)
 
 
 ### Age of Exile
