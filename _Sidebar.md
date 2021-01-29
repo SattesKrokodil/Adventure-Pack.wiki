@@ -14,7 +14,7 @@
 * [Origins](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Origins)
 * [First Steps (Beginners Guide)](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/First-Steps---Beginner's-Guide)
 * [GUI](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/GUI)
-* Gameplay Mechanics
+* [Gameplay Mechanics](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Gameplay-Mechanics)
 * [REI and how to use it](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/REI----Roughly-Enough-Items)
 * [Recipe Modifications](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Recipe-Modifications)
 * [Movement](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Movement)
