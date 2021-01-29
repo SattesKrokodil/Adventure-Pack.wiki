@@ -25,7 +25,7 @@
 * [Small Stuff](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Small-Stuff)
 * [Dynocaps](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Dynocaps)
 * [Heartbond (teleport to player)](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Heartbond-(teleport-to-player))
-* Normal Teleporter
+* [Normal Teleporter](https://www.curseforge.com/minecraft/mc-mods/simple-teleporters-fabric)
 * [Claims (FLAN)](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Claims-(FLAN))
 * [Art of Alchemy](https://github.com/CumulusMC/Art-of-Alchemy/wiki)
 
