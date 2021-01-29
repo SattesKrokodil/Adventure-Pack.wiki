@@ -1,7 +1,7 @@
-## Get the serverpack here:
-## Up to date config and KubeJS folders can be found here:
+### Get the serverpack here:
+### Up to date config and KubeJS folders can be found here:
 
-
+## HOW TO SETUP THE SERVER
 - set EULA to true
 - rename start.txt to start.bat <- this file will start your server with 4GB RAM
 - copy all files to your server via FTP if you are using a server hosting website.
