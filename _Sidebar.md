@@ -4,10 +4,10 @@
 * Official Discord Server
 * Curseforge Page
 * Philosophy
-* [GDLauncher]()
-* [MultiMC]()
-* [CFLauncher]()
-* [Server]()
+* GDLauncher
+* MultiMC
+* CFLauncher
+* Server
 
 ### Start your Adventure!
 * First Steps (Beginners Guide)
@@ -29,21 +29,21 @@
 
 
 ### Age of Exile
-* [Basics]()
-* [Weapons]()
-* [Gear]()
+* Basics
+* Weapons
+* Gear
 * [Stations](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Gear-Stations)
 * [Sockets, Gems and Runewords](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Sockets,-Gems,-Runes-and-Runewords)
-* [Currencies]()
+* Currencies
 
 ### Dimensions
-* [Overworld]()
-* [Nether]()
-* [End]()
-* [Bumblezone]()
-* [Starry Sky]()
-* [Starry Nether]()
-* [Starry End]()
-* [Worldblender]()
+* Overworld
+* Nether
+* End
+* Bumblezone
+* Starry Sky
+* Starry Nether
+* Starry End
+* Worldblender
 
 ### 
