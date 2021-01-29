@@ -1,5 +1,5 @@
-Get the serverpack here:
-Up to date config and KubeJS folders can be found here:
+## Get the serverpack here:
+## Up to date config and KubeJS folders can be found here:
 
 
 - set EULA to true
