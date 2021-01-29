@@ -2,13 +2,13 @@
 
 In order to use Optifine with Adventure Pack, you'll need to make some tweaks
 
-1. Disable/remove the following mods
+**1. Disable/remove the following mods**
 - Blur
 - LambDynamicLights
 - Lithium
 - Sodium
 
-2. Add the following mods/items to your mods folder
+**2. Add the following mods/items to your mods folder**
 - Optifabric (https://www.curseforge.com/minecraft/mc-mods/optifabric)
 - Optifine (https://optifine.net/downloads, just put it in your mods folder)
 
