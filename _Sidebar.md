@@ -3,6 +3,7 @@
 ### Setup & Support
 * Official Discord Server
 * Curseforge Page
+* Philosophy
 * [GDLauncher]()
 * [MultiMC]()
 * [CFLauncher]()
@@ -24,7 +25,8 @@
 * Dynocaps
 * Heartbond Teleporter
 * Normal Teleporter
-*
+* Claims (FLAN)
+
 
 ### Age of Exile
 * [Basics]()
