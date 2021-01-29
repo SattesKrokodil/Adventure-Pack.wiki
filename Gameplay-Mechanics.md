@@ -1,3 +1,4 @@
++ Boosted Darkness & new Ambient sound for better immersion
 + Spawners deactivate after 50 spawned entities
 + Mobs give less and less experience and loot when killed at the same place
 + Chicken don't lay eggs randomly (need to breed them like other animals)
