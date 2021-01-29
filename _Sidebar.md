@@ -3,7 +3,7 @@
 ### Setup & Support
 * Official Discord Server
 * Curseforge Page
-* Philosophy
+* [Philosophy](https://hackmd.io/@satteskrokodil/SJOw8qeBv)
 * GDLauncher
 * MultiMC
 * CFLauncher
