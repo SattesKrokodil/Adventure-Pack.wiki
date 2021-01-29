@@ -4,5 +4,11 @@ You can't do anything wrong, resetting stats is easy and cheap, changing origin 
 **You will keep your equiped gear and your item hotbar on death. You only drop your main inventory.**
 
 1) choose your origin**LINK**
-2) press "H" to open your stats menu, spend your stat points, spell points and talent points.
-3) basic minecraft stuff (craftingtable -> crafting pad, tools, build a small shelter
+2) press "H" to open your stats menu, spend your stat points, spell points and talent points.**LINK**
+3) basic minecraft stuff (craftingtable -> crafting pad, tools, build a small shelter, ...)
+4) get some iron and build a few Plant Jars (-> endless wood)
+5) Build all the stations from Age of Exile**LINK**
+6) Start killing mobs, destroy spawners, gather loot, raid some battletowers
+7) Fishing is a great way to get some crates that will help you out early on
+8) Build a dynocapsule, take your base with you and explore all the dimensions!
+9) join the official discord if you have any questions: https://discord.gg/R8sH4Qd
