@@ -9,6 +9,7 @@ To change your origin, you have to craft "Orb of Origins" and rightclick while h
 ### To activate the special ability (if the origin has one) press "G" per default or change it in your keybinds!
 
 ## Exiled
+A banished warrior - once a follower of Azuna, now a lone wolf.
 **PRO**
 + increased movespeed
 + increased jumpheight
@@ -16,7 +17,16 @@ To change your origin, you have to craft "Orb of Origins" and rightclick while h
 
 **CON**
 + can only eat meat
+
 ## Enderling
+Infused with end magic, this hybrid surprises and confuses it's enemies with normally impossible movement.
+**PRO**
++ active ability "launch into air" (superjump, 20 blocks high)
++ has permanent slowfall
+
+**CON**
++ can only eat plant based food
+
 ## Stalker
 ## Silvam
 ## Vox
