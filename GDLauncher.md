@@ -10,4 +10,4 @@
 
 **Import Instance** - Import a zipped folder containing modpack contents.
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=FZfI1MaDrTE)
+[![Video Explanation](https://media.discordapp.net/attachments/801377348393500673/804721354791583795/unknown.png)](https://www.youtube.com/watch?v=FZfI1MaDrTE&feature=emb_title)
