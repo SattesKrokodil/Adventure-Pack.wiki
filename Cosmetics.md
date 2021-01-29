@@ -16,6 +16,12 @@ adds a lot of awesome building blocks
 
 https://media.discordapp.net/attachments/801377348393500673/804740588486262784/unknown.png
 ## extra doors
+![](https://media.discordapp.net/attachments/801377348393500673/804740818388123669/2020-02-09_18.png)
+
 ## loot beams
+based on item rarity, you will see small particle beams!
+
 ## wings
+obtain fancy wings! elytra was yesterday!
+![](https://media.discordapp.net/attachments/701610575578398730/799634049869545552/unknown.png?width=735&height=516)
 ## ... and a ton of blocks from all the dimension mods to build with!
