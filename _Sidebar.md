@@ -7,7 +7,7 @@
 * [GDLauncher](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/GDLauncher)
 * [MultiMC](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/MultiMC)
 * [CFLauncher](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/CFLauncher)
-* Server
+* [Server](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Server)
 
 ### Start your Adventure!
 * First Steps (Beginners Guide)
