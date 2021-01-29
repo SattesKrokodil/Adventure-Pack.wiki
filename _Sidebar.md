@@ -15,5 +15,16 @@
 * [Gear]()
 * [Stations](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Gear-Stations)
 * [Sockets, Gems and Runewords](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Sockets,-Gems,-Runes-and-Runewords)
+* [Currencies]()
+
 ### Dimensions
+* [Overworld]()
+* [Nether]()
+* [End]()
+* [Bumblezone]()
+* [Starry Sky]()
+* [Starry Nether]()
+* [Starry End]()
+* [Worldblender]()
+
 ### 
