@@ -1,0 +1,1 @@
+### [Home](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/)
