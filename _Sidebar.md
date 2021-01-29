@@ -15,7 +15,7 @@
 * Gameplay Mechanics
 * Recipe Modifications
 * [Movement](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Movement)
-* Cosmetics
+* [Cosmetics](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Cosmetics)
 * 
 
 ### Origins
