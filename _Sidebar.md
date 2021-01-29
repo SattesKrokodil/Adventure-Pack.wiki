@@ -26,7 +26,7 @@
 * Vox
 
 ### Useful Tools
-* Small Stuff
+* [Small Stuff](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Small-Stuff)
 * Dynocaps
 * Heartbond Teleporter
 * Normal Teleporter
