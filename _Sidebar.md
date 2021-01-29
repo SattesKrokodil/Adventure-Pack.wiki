@@ -11,7 +11,11 @@
 
 ### Start your Adventure!
 * First Steps (Beginners Guide)
+* Gameplay Mechanics
 * Recipe Modifications
+* Movement
+* Cosmetics
+* 
 
 ### Origins
 * Overview 
