@@ -1,4 +1,4 @@
-Welcome to the [Fabric] Adventurepack wiki!
+Welcome to the **[Fabric] Adventurepack** wiki!
 
 If you play this pack for the first time you will probably think that it feels like vanilla with a little extra here and there. This pack blends in. But after a few steps, after discovering the first few random generated dungeons, seeing the visually stunning biomes, mountains, caves and hills, after gearing your character a little bit and especially after your first night alone in pure darkness, surrounded by enemies you have not faced before - you will understand what adventure truly means.
 
