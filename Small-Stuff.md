@@ -1,4 +1,3 @@
-## REI
 ## Transfer Chest
 ## Traps
 ## XP Storage
@@ -10,7 +9,6 @@
 ## Auto Crafter
 ## Chains Link
 ## Compressed Blocks
-## Creeperlings
 ## Backpacks
 ## Dank Storage
 ## Expanded Storage
