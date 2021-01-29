@@ -6,7 +6,7 @@
 * [Philosophy](https://hackmd.io/@satteskrokodil/SJOw8qeBv)
 * [GDLauncher](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/GDLauncher)
 * [MultiMC](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/MultiMC)
-* CFLauncher
+* [CFLauncher](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/CFLauncher)
 * Server
 
 ### Start your Adventure!
