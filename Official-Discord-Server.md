@@ -15,7 +15,7 @@
 ### Adventurepack:
 + **Modpack**: get pinged for [Fabric] Adventurepack updates
 + **Serverpack**: get pinged for AP serverpack updates
-+ **oap**: get pinged for updates regarding the **O**ffical **A**dventure**pack** server
++ **oap**: get pinged for updates regarding the **O**ffical **A**dventure**p**ack server
 ### Anima:
 + **Anima Modpack**: get pinged for [Fabric] Anima updates
 + **oa**: get pinged for updates regarding the **O**fficial **A**nima server
