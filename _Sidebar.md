@@ -8,6 +8,12 @@
 
 ### Start your Adventure!
 ### Origins
+* Exiled
+* Enderling
+* Stalker
+* Silvam
+* Vox
+
 ### Useful Tools
 ### Age of Exile
 * [Basics]()
