@@ -4,7 +4,7 @@
 * Official Discord Server
 * [Curseforge Page](https://www.curseforge.com/minecraft/modpacks/fabric-adventure-pack)
 * [Philosophy](https://hackmd.io/@satteskrokodil/SJOw8qeBv)
-* GDLauncher
+* [GDLauncher](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/GDLauncher)
 * MultiMC
 * CFLauncher
 * Server
