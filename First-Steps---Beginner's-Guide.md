@@ -11,4 +11,5 @@ You can't do anything wrong, resetting stats is easy and cheap, changing origin 
 6) start killing mobs, destroy spawners, gather loot, raid some battletowers
 7) fishing is a great way to get some crates that will help you out early on
 8) build a dynocapsule, take your base with you and explore all the dimensions!
-9) join the official [discord](https://discord.gg/R8sH4Qd) if you have any questions
+9) read more about the different tools and items here in the wiki/do all the quests
+10) join the official [discord](https://discord.gg/R8sH4Qd) if you have any questions
