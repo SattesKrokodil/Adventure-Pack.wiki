@@ -27,6 +27,7 @@
 * Heartbond Teleporter
 * Normal Teleporter
 * Claims (FLAN)
+* Art of Alchemy
 
 
 ### Age of Exile
