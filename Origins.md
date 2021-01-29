@@ -6,4 +6,16 @@ Link to the very helpful **origins discord**: https://discord.gg/4mTMHu3
 
 To change your origin, you have to craft "Orb of Origins" and rightclick while holding it. They are not gamechanging, but more a way to customize your character a little more. 
 
-## To activate the special ability (if the origin has one) press "G" per default or change it in your keybinds!
+### To activate the special ability (if the origin has one) press "G" per default or change it in your keybinds!
+
+## Exiled
+**PRO**
++ increased movespeed
++ increased jumpheight
++ takes no fall damage
+**CON**
++ can only eat meat
+## Enderling
+## Stalker
+## Silvam
+## Vox
