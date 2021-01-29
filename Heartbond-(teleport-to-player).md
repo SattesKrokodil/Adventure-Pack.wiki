@@ -1,8 +1,8 @@
-##EnderHeart 
+## EnderHeart 
 Craft an Ender Heart by surrounding a Nether Star with 4 Ender Pearls in a crafting table. Ender Hearts are equippable items (they have their own Curios slot!) and can be linked to one another.
 
  
-##EnderSoul  
+## EnderSoul  
 
 By combining two Ender Hearts with soul sand or soul soil, you create an Ender Soul which links the two hearts together. Using this technique, a single Ender Heart can be linked to as many other Ender Hearts as you want, and as many times as you want.
 
