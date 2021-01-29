@@ -8,7 +8,7 @@
 * [MultiMC](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/MultiMC)
 * [CFLauncher](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/CFLauncher)
 * [Server](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Server)
-* [Optifine & Shaders]()
+* [Optifine & Shaders](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Optifine-and-Shaders)
 
 ### Start your Adventure!
 * First Steps (Beginners Guide)
