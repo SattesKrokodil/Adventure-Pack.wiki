@@ -2,7 +2,7 @@
 
 ### Setup & Support
 * Official Discord Server
-* Curseforge Page
+* [Curseforge Page](https://www.curseforge.com/minecraft/modpacks/fabric-adventure-pack)
 * [Philosophy](https://hackmd.io/@satteskrokodil/SJOw8qeBv)
 * GDLauncher
 * MultiMC
