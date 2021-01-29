@@ -8,6 +8,9 @@ you can equip your items and weapons in these two cosmetic slots (mainly to show
 
 ![](https://media.discordapp.net/attachments/801377348393500673/804739682918858772/unknown.png)
 ## adorn
+used for decoration and interior design
+
+![](https://media.discordapp.net/attachments/801377348393500673/804740193366048808/3-dzdq8ez.png)
 ## blockus
 ## extra doors
 ## loot beams
