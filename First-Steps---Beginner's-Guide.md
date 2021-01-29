@@ -3,7 +3,7 @@ You can't do anything wrong, resetting stats is easy and cheap, changing origin 
 
 **You will keep your equiped gear and your item hotbar on death. You only drop your main inventory.**
 
-1) choose your origin**LINK**
+1) choose your [origin](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Origins)
 2) press "H" to open your stats menu, spend your stat points, spell points and talent points.**LINK**
 3) basic minecraft stuff (craftingtable -> crafting pad, tools, build a small shelter, ...)
 4) get some iron and build a few Plant Jars (-> endless wood)
