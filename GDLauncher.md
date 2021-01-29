@@ -6,7 +6,7 @@
 
 **Create Instance** - Allows you to create an instance of Vanilla, Forge, or Fabric.
 
-**Browse Modpacks** - Browse already created modpacks to download.
+**Browse Modpacks** - Browse already created modpacks to download. (search for [Fabric] Adventure Pack)
 
 **Import Instance** - Import a **zipped** folder containing modpack contents. (basically the zip you downloaded from Curseforge)
 
