@@ -32,6 +32,7 @@
 
 ### Age of Exile
 * Basics
+* Enemies
 * Weapons
 * Gear
 * Spells and Talents
