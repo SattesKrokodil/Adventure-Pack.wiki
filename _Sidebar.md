@@ -11,6 +11,7 @@
 * [Optifine & Shaders](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Optifine-and-Shaders)
 
 ### Start your Adventure!
+* [Origins](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Origins)
 * [First Steps (Beginners Guide)](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/First-Steps---Beginner's-Guide)
 * [GUI](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/GUI)
 * Gameplay Mechanics
@@ -18,15 +19,7 @@
 * [Recipe Modifications](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Recipe-Modifications)
 * [Movement](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Movement)
 * [Cosmetics](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Cosmetics)
-* 
 
-### Origins
-* Overview 
-* Exiled
-* Enderling
-* Stalker
-* Silvam
-* Vox
 
 ### Useful Tools
 * [Small Stuff](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Small-Stuff)
