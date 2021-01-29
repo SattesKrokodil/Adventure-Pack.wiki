@@ -5,7 +5,7 @@
 * [Curseforge Page](https://www.curseforge.com/minecraft/modpacks/fabric-adventure-pack)
 * [Philosophy](https://hackmd.io/@satteskrokodil/SJOw8qeBv)
 * [GDLauncher](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/GDLauncher)
-* MultiMC
+* [MultiMC](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/MultiMC)
 * CFLauncher
 * Server
 
