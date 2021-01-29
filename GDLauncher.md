@@ -1,4 +1,4 @@
-## Important: You will need to have Java 8 (64-bit) installed. [get java](https://www.java.com/en/)
+## Important: You will need to have Java 8 (64-bit) installed. >> [get java](https://www.java.com/en/) <<
 
 * Get GDLauncher here: [GDLauncher](https://gdevs.io/)
 * install it
