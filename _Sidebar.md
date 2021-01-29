@@ -1,12 +1,17 @@
 ### [Home](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki)
 
-### Setup
+### Setup & Support
+* Official Discord Server
+* Curseforge Page
 * [GDLauncher]()
 * [MultiMC]()
 * [CFLauncher]()
 * [Server]()
 
 ### Start your Adventure!
+* First Steps (Beginners Guide)
+* Recipe Modifications
+
 ### Origins
 * Exiled
 * Enderling
@@ -15,6 +20,12 @@
 * Vox
 
 ### Useful Tools
+* Small Stuff
+* Dynocaps
+* Heartbond Teleporter
+* Normal Teleporter
+*
+
 ### Age of Exile
 * [Basics]()
 * [Weapons]()
