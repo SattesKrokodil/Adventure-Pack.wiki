@@ -13,6 +13,7 @@ To change your origin, you have to craft "Orb of Origins" and rightclick while h
 + increased movespeed
 + increased jumpheight
 + takes no fall damage
+
 **CON**
 + can only eat meat
 ## Enderling
