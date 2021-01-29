@@ -13,7 +13,7 @@
 * First Steps (Beginners Guide)
 * Gameplay Mechanics
 * Recipe Modifications
-* Movement
+* [Movement](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Movement)
 * Cosmetics
 * 
 
