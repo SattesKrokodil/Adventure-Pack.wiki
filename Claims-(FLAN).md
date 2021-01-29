@@ -9,46 +9,46 @@ To create claims you right click with the claiming tool (a golden hoe by default
 
 ## List of commands Flan offers in form of /flan <command name>:
 
-menu: when standing in a claim you have permissions for opens the claim menu
+**menu**: when standing in a claim you have permissions for opens the claim menu
 
-claimInfo: prints infos about the claim you're standing in
+**claimInfo**: prints infos about the claim you're standing in
 
-delete: deletes the current claim
+**delete**: deletes the current claim
 
-deleteAll: deletes all your claims (you need to double type to confirm it so no accidents)
+**deleteAll**: deletes all your claims (you need to double type to confirm it so no accidents)
 
-deleteSubClaim: deletes the current subclaim
+**deleteSubClaim**: deletes the current subclaim
 
-deleteAllSubClaims: deletes all subclaim of the current claim
+**deleteAllSubClaims**: deletes all subclaim of the current claim
 
-list: lists all claims you have. if op also gives ability to list other players claims
+**list**: lists all claims you have. if op also gives ability to list other players claims
 
-switchMode: switch between normal and subclaim mode
+**switchMode**: switch between normal and subclaim mode
 
-group add|remove <name> : adds/removes the group with that name. Also editable via the claim menu.
+**group add|remove <name>** : adds/removes the group with that name. Also editable via the claim menu.
 
-group players add|remove <player> [overwrite]: adds/remove a player to the group. if overwrite then will overwrite the players current group else does nothing. Also editable via the claim menu.
+**group players add|remove <player> [overwrite]**: adds/remove a player to the group. if overwrite then will overwrite the players current group else does nothing. Also editable via the claim menu.
 
-transferClaim <player>: gives ownership of the claim to the specified player. only works if you're the claim owner
+**transferClaim <player>**: gives ownership of the claim to the specified player. only works if you're the claim owner
 
-addClaim <x y z> <x y z>: creates a claim with the given positions. same as using the claim tool
+**addClaim <x y z> <x y z>**: creates a claim with the given positions. same as using the claim tool
 
-editPermission global | (group <name>) <permission> true | false | default: sets global/group permissions. Also editable via the claim menu (for group perm right click on the group in the menu)
+**editPermission global | (group <name>) <permission> true | false | default**: sets global/group permissions. Also editable via the claim menu (for group perm right click on the group in the menu)
 
  
 
 ## Admincommands (in form /flan <command> too):
 
-reload: reloads the config ingame
+**reload**: reloads the config ingame
 
-adminMode: switches to admin mode ignoring all claims
+**adminMode**: switches to admin mode ignoring all claims
 
-readGriefPreventionData: parses data from the GriefPrevention plugin to Flan
+**readGriefPreventionData**: parses data from the GriefPrevention plugin to Flan
 
-setAdminClaim: sets a claim to an admin claim
+**setAdminClaim**: sets a claim to an admin claim
 
-listAdminClaim: lists all admin claims in the current world
+**listAdminClaim**: lists all admin claims in the current world
 
-adminDelete [all <player>]: force deletes the current claim or deletes all claims from the specified player
+**adminDelete **[all <player>]: force deletes the current claim or deletes all claims from the specified player
 
-giveClaimBlocks <amount>: gives a player additional claim blocks
+**giveClaimBlocks <amount>**: gives a player additional claim blocks
