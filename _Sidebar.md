@@ -31,7 +31,7 @@
 ### Useful Tools
 * [Small Stuff](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Small-Stuff)
 * Dynocaps
-* Heartbond Teleporter
+* [Heartbond (teleport to player)](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Heartbond-(teleport-to-player))
 * Normal Teleporter
 * Claims (FLAN)
 * Art of Alchemy
