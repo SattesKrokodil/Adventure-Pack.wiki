@@ -1,1 +1,3 @@
-### [Home](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/)
+### [Home](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki)
+
+### Setup
