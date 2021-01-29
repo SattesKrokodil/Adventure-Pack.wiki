@@ -1,7 +1,7 @@
 ### [Home](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki)
 
 ### Setup & Support
-* Official Discord Server
+* [Official Discord Server](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Official-Discord-Server)
 * [Curseforge Page](https://www.curseforge.com/minecraft/modpacks/fabric-adventure-pack)
 * [Philosophy](https://hackmd.io/@satteskrokodil/SJOw8qeBv)
 * [GDLauncher](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/GDLauncher)
