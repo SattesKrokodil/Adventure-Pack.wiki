@@ -15,7 +15,7 @@
 * [GUI](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/GUI)
 * Gameplay Mechanics
 * [REI and how to use it](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/REI----Roughly-Enough-Items)
-* Recipe Modifications
+* [Recipe Modifications](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Recipe-Modifications)
 * [Movement](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Movement)
 * [Cosmetics](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Cosmetics)
 * 
