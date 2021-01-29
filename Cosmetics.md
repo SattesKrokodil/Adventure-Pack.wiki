@@ -21,6 +21,8 @@ adds a lot of awesome building blocks
 ## loot beams
 based on item rarity, you will see small particle beams!
 
+![](https://media.discordapp.net/attachments/801377348393500673/804743865957089320/unknown.png)
+
 ## wings
 obtain fancy wings! elytra was yesterday!
 ![](https://media.discordapp.net/attachments/701610575578398730/799634049869545552/unknown.png?width=735&height=516)
