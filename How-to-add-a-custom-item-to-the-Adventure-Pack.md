@@ -1,4 +1,4 @@
-This tutorial was created by panbanan.
+_This tutorial was created by panbanan._
 
 In this tutorial, I'll show you how I manage to add a unique weapon item for the Adventure Pack with custom sprite. This may need a different approach for armours since the data pack uses reskin option to render them.
 
@@ -10,7 +10,7 @@ What you need to know/have before starting.
 
 My approach was to use existing code from existing items to avoid writing code with incorrect syntax. Remember to create a copy of your files before you start editing anything and when using existing files - work on a copy, not on original files. Always save the files you have added before continue to next step.
 
-@Discalaimer@ I'm not responsible for anything regards this tutorial. You are doing it for your own risk. Do backups.
+_@Discalaimer@ I'm not responsible for anything regards this tutorial. You are doing it for your own risk. Do backups._
 
 To add an item to the AP go to the kubejs folder. If you are using CurseForge launcher it will be in C:\Users\"username"\Twitch\Minecraft\Instances\[FABRIC] Adventure Pack directory.
 
