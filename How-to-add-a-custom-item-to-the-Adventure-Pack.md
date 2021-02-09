@@ -24,7 +24,9 @@ Go to assets\mmorpg. In this folder, we are adding our texture sprite (must be d
 Folders that you saw here need to be created in the same way as the file structure looks like inside of the Age of Exile mod. To check it open the Age_of_Exile.jar inside the AP mods folder using a program like WinZip/WinRar. 
 Next, we need to add the file location Json to the folders "models". To open Jsons I'm using the KomodEdit but you can use whatever you fancy.
 
-![](https://cdn.discordapp.com/attachments/808671347059458108/808678018112946176/models_root.PNG) ![](https://cdn.discordapp.com/attachments/808671347059458108/808676211521486868/arrow.png) ![](https://cdn.discordapp.com/attachments/808671347059458108/808674943758893066/models.PNG) ![](https://cdn.discordapp.com/attachments/808671347059458108/808676211521486868/arrow.png) ![](https://cdn.discordapp.com/attachments/808671347059458108/808678782705467392/models_Json.PNG)
+![](https://cdn.discordapp.com/attachments/808671347059458108/808678018112946176/models_root.PNG) ![](https://cdn.discordapp.com/attachments/808671347059458108/808676211521486868/arrow.png) ![](https://cdn.discordapp.com/attachments/808671347059458108/808674943758893066/models.PNG) 
+
+![](https://cdn.discordapp.com/attachments/808671347059458108/808676211521486868/arrow.png) ![](https://cdn.discordapp.com/attachments/808671347059458108/808678782705467392/models_Json.PNG)
 
 Make quadruple check if the directories you've created are matching the directories from AoE mod. Next step is to add the item details for AoE mod to use. Go to kubejs\data\mmorpg folder.
 
@@ -77,7 +79,7 @@ Where "item_name" is the same name of your item you've been using before. Also, 
 
 The final step is to inform the pack to register the item. Go to kubejs\startup_script open the script.js with the text editor like notepad++ (I recommend)
 
-![](https://cdn.discordapp.com/attachments/808671347059458108/808705423158018058/scriptdir.PNG) ![](https://cdn.discordapp.com/attachments/808671347059458108/808676211521486868/arrow.png) ![](https://cdn.discordapp.com/attachments/808671347059458108/808705556776091688/script.PNG)
+![](https://cdn.discordapp.com/attachments/808671347059458108/808705423158018058/scriptdir.PNG) ![](https://cdn.discordapp.com/attachments/808671347059458108/808682151050346516/arrowdown.png) ![](https://cdn.discordapp.com/attachments/808671347059458108/808705556776091688/script.PNG)
 
 Uncomment the "event.create...." line and change the "example_item" in brackets to our file directory "mmorpg:uniques/weapon/item_name" and in second bracket type the "Item Name". It should look like in the example below for banana_staff. 
 
