@@ -45,10 +45,9 @@
 * Overworld
 * Nether
 * End
-* Bumblezone
 * Starry Sky
 * Starry Nether
 * Starry End
-* Worldblender
+
 
 ### 
