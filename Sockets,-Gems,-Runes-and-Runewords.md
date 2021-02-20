@@ -90,6 +90,8 @@ Momentum(37): Yun Mos Nos Xer – phys dmg, armor pen, crit chance + dmg
 
 ### Jewelry:
 
+Rift
+
 Scholar(10): Ita Mos – 5-15% exp 
 
 Infinity(35): Xer Wir Oru – Magic Shield Regen, Mana Regen
