@@ -24,4 +24,4 @@ Along your journey you will find different items - currency items to be precicse
 
 ![](https://media.discordapp.net/attachments/710415802121191495/764122174251335690/unknown.png)
 
-If you want to prevent your items from beeing destroyed you should treat them good. Repair them every now and then! Put the item you want to repair into the bottom slot and use fuel in the top one. There are different fuels you can use - each comes with different fuel efficience. Examples are redstone dust, iron ingots or magic essence. To see all usable fuels hover the help icon in the top right corner of the station interface.
+If you want to prevent your items from beeing destroyed you should treat them good. Repair them every now and then! Put the item you want to repair into the bottom slot and use fuel in the top one. There are different fuels you can use - each comes with different fuel efficience. Examples are redstone dust, iron ingots or magic essence. To see all usable fuels hover the help icon in the top right corner of the station interface!
