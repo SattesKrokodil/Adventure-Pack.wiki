@@ -51,4 +51,4 @@
 
 
 ### Friends and Foes
-* [Zombie](https://github.com/SattesKrokodil/Adventure-Pack/wiki/Zombie)
+* [Undead](https://github.com/SattesKrokodil/Adventure-Pack/wiki/Undead)
