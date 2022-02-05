@@ -51,4 +51,7 @@
 
 
 ### Friends and Foes
+* [Animals](https://github.com/SattesKrokodil/Adventure-Pack/wiki/Animals)
 * [Undead](https://github.com/SattesKrokodil/Adventure-Pack/wiki/Undead)
+* [Living](https://github.com/SattesKrokodil/Adventure-Pack/wiki/Living)
+* [Mystic](https://github.com/SattesKrokodil/Adventure-Pack/wiki/Mystic)
