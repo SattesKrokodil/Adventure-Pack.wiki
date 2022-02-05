@@ -50,4 +50,5 @@
 * Starry End
 
 
-### 
+### Friends and Foes
+* [Stations](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Gear-Stations)
