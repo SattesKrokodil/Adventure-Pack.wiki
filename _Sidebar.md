@@ -1,57 +1,50 @@
-### [Home](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki)
+### [Royal Codex Wiki Home](https://satteskrokodil.github.io/Adventure-Pack/)
 
-### Setup & Support
-* [Official Discord Server](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Official-Discord-Server)
-* [Curseforge Page](https://www.curseforge.com/minecraft/modpacks/fabric-adventure-pack)
-* [Philosophy](https://hackmd.io/@satteskrokodil/SJOw8qeBv)
-* [GDLauncher](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/GDLauncher)
-* [MultiMC](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/MultiMC)
-* [CFLauncher](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/CFLauncher)
-* [Server](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Server)
-* [Optifine & Shaders](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Optifine-and-Shaders)
+**1. Start Here**
+- [Installation](https://satteskrokodil.github.io/Adventure-Pack/start-here/installation/)
+- [Getting Started](https://satteskrokodil.github.io/Adventure-Pack/start-here/getting-started/)
+- [Controls & Hub](https://satteskrokodil.github.io/Adventure-Pack/start-here/controls-and-hub/)
 
-### Start your Adventure!
-* [Origins](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Origins)
-* [First Steps (Beginners Guide)](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/First-Steps---Beginner's-Guide)
-* [GUI](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/GUI)
-* [Gameplay Mechanics](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Gameplay-Mechanics)
-* [REI and how to use it](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/REI----Roughly-Enough-Items)
-* [Recipe Modifications](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Recipe-Modifications)
-* [Movement](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Movement)
-* [Cosmetics](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Cosmetics)
+**2. Karsheim Sanctuary**
+- [City Overview](https://satteskrokodil.github.io/Adventure-Pack/karsheim/overview/)
+- [NPCs & Merchants](https://satteskrokodil.github.io/Adventure-Pack/karsheim/npcs-and-merchants/)
+- [Hall of Realms](https://satteskrokodil.github.io/Adventure-Pack/karsheim/hall-of-realms/)
 
+**3. Combat & Magic**
+- [Tactical Combat](https://satteskrokodil.github.io/Adventure-Pack/combat/tactical-combat/)
+- [Stats & Formulas](https://satteskrokodil.github.io/Adventure-Pack/combat/stats-and-formulas/)
+- [Skill Trees](https://satteskrokodil.github.io/Adventure-Pack/combat/skill-trees/)
+- [Spellforge & Runes](https://satteskrokodil.github.io/Adventure-Pack/magic/spellforge-and-runes/)
+- [Spells & Support Gems](https://satteskrokodil.github.io/Adventure-Pack/magic/spells-and-gems/)
 
-### Useful Tools
-* [Small Stuff](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Small-Stuff)
-* [Dynocaps](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Dynocaps)
-* [Heartbond (teleport to player)](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Heartbond-(teleport-to-player))
-* [Normal Teleporter](https://www.curseforge.com/minecraft/mc-mods/simple-teleporters-fabric)
-* [Claims (FLAN)](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Claims-(FLAN))
-* [Art of Alchemy](https://github.com/CumulusMC/Art-of-Alchemy/wiki)
+**4. Gear & Runewords**
+- [Tiers & Gear Sets](https://satteskrokodil.github.io/Adventure-Pack/gear/tiers-and-sets/)
+- [Uniques & Mob Armor](https://satteskrokodil.github.io/Adventure-Pack/gear/uniques-and-mob-armor/)
+- [Affixes, Sockets & Runewords](https://satteskrokodil.github.io/Adventure-Pack/gear/affixes-sockets-runewords/)
 
+**5. Dungeons & Realms**
+- [Biome Dungeons](https://satteskrokodil.github.io/Adventure-Pack/dungeons/biome-dungeons/)
+- [Ptericlea](https://satteskrokodil.github.io/Adventure-Pack/dungeons/ptericlea/)
+- [Jumping Puzzles & Trials](https://satteskrokodil.github.io/Adventure-Pack/dungeons/jumping-puzzles/)
+- [World & Seasons](https://satteskrokodil.github.io/Adventure-Pack/realms/world-and-seasons/)
+- [The Wyrd](https://satteskrokodil.github.io/Adventure-Pack/realms/the-wyrd/)
 
-### Age of Exile
-* Basics
-* Enemies
-* Weapons
-* Gear
-* Spells and Talents
-* [Stations](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Gear-Stations)
-* [Sockets, Gems and Runewords](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Sockets,-Gems,-Runes-and-Runewords)
-* Currencies
-* Stats
+**6. Professions & Economy**
+- [Overview & Supply Web](https://satteskrokodil.github.io/Adventure-Pack/professions/overview-and-supply-web/)
+- [Minigames & Workshops](https://satteskrokodil.github.io/Adventure-Pack/professions/minigames/)
+- [Discoverable Blueprints](https://satteskrokodil.github.io/Adventure-Pack/professions/discoverable-blueprints/)
 
-### Dimensions
-* Overworld
-* Nether
-* End
-* Starry Sky
-* Starry Nether
-* Starry End
+**7. Companions & Collectibles**
+- [Mounts](https://satteskrokodil.github.io/Adventure-Pack/companions/mounts/)
+- [Familiars](https://satteskrokodil.github.io/Adventure-Pack/companions/familiars/)
+- [Cards, Backpacks & Titles](https://satteskrokodil.github.io/Adventure-Pack/companions/cards-backpacks-titles/)
 
+**8. Quest Codex & Server**
+- [Quest Codex](https://satteskrokodil.github.io/Adventure-Pack/quests/codex/)
+- [Multiplayer & FAQ](https://satteskrokodil.github.io/Adventure-Pack/server/multiplayer-and-faq/)
 
-### Friends and Foes
-* [Animals](https://github.com/SattesKrokodil/Adventure-Pack/wiki/Animals)
-* [Undead](https://github.com/SattesKrokodil/Adventure-Pack/wiki/Undead)
-* [Living](https://github.com/SattesKrokodil/Adventure-Pack/wiki/Living)
-* [Mystic](https://github.com/SattesKrokodil/Adventure-Pack/wiki/Mystic)
+---
+
+**Community & Source**
+- [Official Discord](https://discord.gg/B2K5RxzT9k)
+- [Wiki Source Repo](https://github.com/SattesKrokodil/Adventure-Pack)
