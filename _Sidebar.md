@@ -28,6 +28,7 @@
 - [Jumping Puzzles & Trials](https://satteskrokodil.github.io/Adventure-Pack/dungeons/jumping-puzzles/)
 - [World & Seasons](https://satteskrokodil.github.io/Adventure-Pack/realms/world-and-seasons/)
 - [The Wyrd](https://satteskrokodil.github.io/Adventure-Pack/realms/the-wyrd/)
+- [Mob Bestiary & Drops](https://satteskrokodil.github.io/Adventure-Pack/realms/mob-drops/)
 
 **6. Professions & Economy**
 - [Overview & Supply Web](https://satteskrokodil.github.io/Adventure-Pack/professions/overview-and-supply-web/)
